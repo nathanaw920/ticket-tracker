@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Editor
+.vscode/
+
+# Windows and OneDrive
+desktop.ini
+Thumbs.db
