@@ -2,7 +2,7 @@
 
 A small command-line ticket tracker in Python. You can log support tickets, see the open ones with the most urgent at the top, add notes as you work them, close them, and get a quick count of where things stand.
 
-I built this to get back into Python and to practice testing my own code instead of just running it and hoping.
+I built this to sharpen my Python and to practice testing my own code the way a QA tester would, instead of just running it and hoping.
 
 ## Running it
 
